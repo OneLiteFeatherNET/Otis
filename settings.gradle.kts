@@ -11,7 +11,7 @@ dependencyResolutionManagement {
     }
     versionCatalogs {
         create("libs") {
-            version("micronaut", "5.0.2")
+            version("micronaut", "5.1.0")
             version("annotations", "26.1.0")
             version("shadow", "9.6.1")
             version("velocity", "4.3.1")
